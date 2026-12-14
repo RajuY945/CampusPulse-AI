@@ -1,0 +1,481 @@
+feedback_id,feedback_text,category,sentiment
+FB001,"The updated data structures syllabus covers practical coding problems relevant to technical interviews.",Academics,Positive
+FB002,"Lab sessions give us great hands-on practice alongside classroom theory.",Academics,Positive
+FB003,"Continuous internal assessments helped me stay consistent throughout the semester.",Academics,Positive
+FB004,"The new elective courses on cloud computing and AI are well structured and engaging.",Academics,Positive
+FB005,"Exam timetables were published well in advance so students could plan revision smoothly.",Academics,Positive
+FB006,"Mini project evaluations encouraged real teamwork and problem solving skills.",Academics,Positive
+FB007,"Question papers were fair and closely matched the topics taught in lectures.",Academics,Positive
+FB008,"Extra tutorial classes before midterms boosted confidence for difficult mathematics modules.",Academics,Positive
+FB009,"The credit transfer and internship academic guidelines are clear and student friendly.",Academics,Positive
+FB010,"Grading rubrics for assignments were transparent and helped us understand expectations.",Academics,Positive
+FB011,"Industry case studies included in the coursework made core subjects much more interesting.",Academics,Positive
+FB012,"Weekly coding quizzes improved our problem solving speed before final exams.",Academics,Positive
+FB013,"The syllabus feels outdated and barely includes modern frameworks used in industry.",Academics,Negative
+FB014,"Too many assignment deadlines clash in the same week right before internal exams.",Academics,Negative
+FB015,"Exam results were delayed for months without any clear academic update.",Academics,Negative
+FB016,"Practical lab manuals are poorly written and full of broken instructions.",Academics,Negative
+FB017,"The timetable has awkward three-hour gaps between back-to-back core lectures.",Academics,Negative
+FB018,"Final exam questions included several topics that were skipped in the curriculum.",Academics,Negative
+FB019,"Revaluation of answer scripts takes too long and lacks transparency.",Academics,Negative
+FB020,"There are not enough electives offered in our department this semester.",Academics,Negative
+FB021,"Course registration portal crashed repeatedly when choosing semester electives.",Academics,Negative
+FB022,"Attendance rules are overly rigid even when students attend hackathons or medical visits.",Academics,Negative
+FB023,"Internal marks distribution was never explained clearly before grading.",Academics,Negative
+FB024,"Lab exams were scheduled on consecutive days with zero preparation time.",Academics,Negative
+FB025,"The third semester curriculum has four theory courses and two laboratory subjects.",Academics,Neutral
+FB026,"Midterm examinations are scheduled during the second week of next month.",Academics,Neutral
+FB027,"Students must earn at least 160 credits to graduate under the current academic regulation.",Academics,Neutral
+FB028,"The academic calendar lists both practical assessments and theory end-semester dates.",Academics,Neutral
+FB029,"Course outlines and reference textbooks are uploaded on the learning portal.",Academics,Neutral
+FB030,"Project review presentations will be conducted in two phases this semester.",Academics,Neutral
+FB031,"Internal evaluation carries forty percent weightage while final exams carry sixty percent.",Academics,Neutral
+FB032,"Optional bridge classes are held on Saturdays for lateral entry students.",Academics,Neutral
+FB033,"Attendance percentages are updated weekly on the student academic portal.",Academics,Neutral
+FB034,"Elective selection forms were distributed to all third-year classes today.",Academics,Neutral
+FB035,"The syllabus booklet for the new batch is available on the department webpage.",Academics,Neutral
+FB036,"Final year students submit their capstone project abstract at the start of semester seven.",Academics,Neutral
+FB037,"Our machine learning professor explains complex algorithms clearly with real examples.",Faculty,Positive
+FB038,"Faculty members stay after class to patiently clear doubts before exams.",Faculty,Positive
+FB039,"Dr. Nair provides detailed constructive feedback on every research report we submit.",Faculty,Positive
+FB040,"The mentoring sessions with our class advisor are genuinely supportive and motivating.",Faculty,Positive
+FB041,"Lab instructors guide students step by step during hardware debugging sessions.",Faculty,Positive
+FB042,"Professors share helpful lecture notes and code repositories immediately after class.",Faculty,Positive
+FB043,"Our statistics lecturer encourages questions and makes every class interactive.",Faculty,Positive
+FB044,"Faculty mentors actively helped our team prepare for the national hackathon.",Faculty,Positive
+FB045,"Guest lectures arranged by our department professors gave valuable career insights.",Faculty,Positive
+FB046,"Teachers are approachable during office hours and respond promptly to student emails.",Faculty,Positive
+FB047,"The new assistant professor brings fresh energy and practical demonstrations to lectures.",Faculty,Positive
+FB048,"Our project guide reviewed drafts carefully and gave actionable suggestions.",Faculty,Positive
+FB049,"Some instructors rush through slides without checking whether students understand.",Faculty,Negative
+FB050,"Classes are frequently cancelled at the last minute without prior notice from the lecturer.",Faculty,Negative
+FB051,"A few faculty members refuse to answer questions and discourage classroom discussion.",Faculty,Negative
+FB052,"Assignment feedback is rarely provided so we never learn from our mistakes.",Faculty,Negative
+FB053,"The substitute teacher for operating systems struggles to explain basic concepts clearly.",Faculty,Negative
+FB054,"Professors often arrive fifteen minutes late and rush through important derivations.",Faculty,Negative
+FB055,"Our lab assistant is unhelpful and gets annoyed when equipment fails.",Faculty,Negative
+FB056,"Lecturers read directly off textbook PDFs instead of teaching the material.",Faculty,Negative
+FB057,"Project mentors are unavailable during crucial submission weeks.",Faculty,Negative
+FB058,"Emails sent to course instructors regarding attendance corrections go unanswered for weeks.",Faculty,Negative
+FB059,"Grading seems inconsistent across different sections taught by different teachers.",Faculty,Negative
+FB060,"Two core subjects still do not have permanent faculty assigned this term.",Faculty,Negative
+FB061,"Professor Sharma conducts regular office hours every Tuesday and Thursday afternoon.",Faculty,Neutral
+FB062,"Each section is assigned one faculty advisor for academic mentoring.",Faculty,Neutral
+FB063,"The department has twelve permanent professors and four visiting lecturers.",Faculty,Neutral
+FB064,"Faculty consultation timings are posted outside the staff room door.",Faculty,Neutral
+FB065,"Guest speakers from alumni networks visit once a month during department seminars.",Faculty,Neutral
+FB066,"Teaching assistants help grade weekly programming lab exercises.",Faculty,Neutral
+FB067,"Lecture slides are shared by the instructor through the course group every Friday.",Faculty,Neutral
+FB068,"The faculty coordinator announced the schedule for viva voce evaluations.",Faculty,Neutral
+FB069,"Two professors from the electronics department attended the national conference.",Faculty,Neutral
+FB070,"Class representatives coordinate lecture updates directly with course instructors.",Faculty,Neutral
+FB071,"Faculty duty rosters for exam invigilation were circulated this morning.",Faculty,Neutral
+FB072,"New lab demonstrators joined the mechanical department at the start of term.",Faculty,Neutral
+FB073,"The newly renovated smart classrooms have crisp projectors and clear audio systems.",Infrastructure,Positive
+FB074,"Campus wifi speed in the computer center is fast and reliable for video calls.",Infrastructure,Positive
+FB075,"Air conditioning in the main auditorium works wonderfully during big seminars.",Infrastructure,Positive
+FB076,"Restrooms on the engineering block floors are kept clean and well stocked.",Infrastructure,Positive
+FB077,"Computer labs are equipped with modern workstations and updated software tools.",Infrastructure,Positive
+FB078,"Solar lighting along campus walkways makes evening walks feel bright and safe.",Infrastructure,Positive
+FB079,"Drinking water coolers on every floor are regularly serviced and chilled.",Infrastructure,Positive
+FB080,"The new robotics lab has ample workbench space and reliable power backups.",Infrastructure,Positive
+FB081,"Elevators in the academic tower run smoothly and reduce rush between classes.",Infrastructure,Positive
+FB082,"Campus landscaping and shaded seating benches create a pleasant study atmosphere.",Infrastructure,Positive
+FB083,"Classroom acoustics and ergonomic desks make long lectures much more comfortable.",Infrastructure,Positive
+FB084,"Backup generators kick in immediately whenever there is a power outage.",Infrastructure,Positive
+FB085,"Classroom projectors flicker constantly and bulbs are dim during afternoon classes.",Infrastructure,Negative
+FB086,"Campus wifi disconnects every ten minutes inside the third floor classrooms.",Infrastructure,Negative
+FB087,"Several ceiling fans and air conditioners in block B have been broken for weeks.",Infrastructure,Negative
+FB088,"Washrooms near the mechanical wing lack running water and proper locks.",Infrastructure,Negative
+FB089,"Laboratory computers hang frequently and lack enough RAM for simulation tools.",Infrastructure,Negative
+FB090,"Rainwater leaks through the corridor roof near the seminar hall.",Infrastructure,Negative
+FB091,"Power sockets at lab benches are loose and many desks have no charging points.",Infrastructure,Negative
+FB092,"Classroom benches are cramped and several chairs have broken armrests.",Infrastructure,Negative
+FB093,"The main elevator has been out of service for over a month.",Infrastructure,Negative
+FB094,"Poor ventilation makes afternoon classes in the top floor rooms unbearably hot.",Infrastructure,Negative
+FB095,"Parking lot pathways get flooded and muddy whenever it rains heavily.",Infrastructure,Negative
+FB096,"Microphones in lecture hall three produce loud static noise during presentations.",Infrastructure,Negative
+FB097,"The main academic building has four floors with six classrooms on each level.",Infrastructure,Neutral
+FB098,"Campus network maintenance is scheduled every Sunday between midnight and two AM.",Infrastructure,Neutral
+FB099,"Each computer laboratory seats sixty students at individual desktop stations.",Infrastructure,Neutral
+FB100,"Water purifiers are installed near the staircase on every academic floor.",Infrastructure,Neutral
+FB101,"Seminar hall bookings are managed through the facility request form.",Infrastructure,Neutral
+FB102,"Classroom numbers and wing directions are marked on hallway signboards.",Infrastructure,Neutral
+FB103,"The campus electrical substation supplies power to all teaching blocks.",Infrastructure,Neutral
+FB104,"CCTV cameras are mounted at building entrances and main corridor intersections.",Infrastructure,Neutral
+FB105,"Two student common rooms are located on the ground floor of block A.",Infrastructure,Neutral
+FB106,"Campus maintenance staff inspect fire extinguishers once every quarter.",Infrastructure,Neutral
+FB107,"Projector screens are mounted in all lecture rooms across the east wing.",Infrastructure,Neutral
+FB108,"Bicycle racks are placed outside the main gate and science block.",Infrastructure,Neutral
+FB109,"The central library has a peaceful quiet reading zone ideal for exam preparation.",Library,Positive
+FB110,"Digital journal subscriptions like IEEE and Springer are easy to access on campus.",Library,Positive
+FB111,"Librarians are very helpful in locating rare reference books and past question papers.",Library,Positive
+FB112,"Extended library hours during final exams are super helpful for night studiers.",Library,Positive
+FB113,"The online book reservation and renewal portal works smoothly without delays.",Library,Positive
+FB114,"Air conditioned reading rooms and plenty of power outlets make studying comfortable.",Library,Positive
+FB115,"The newly added competitive exam section has updated GATE and GRE guides.",Library,Positive
+FB116,"Self-checkout kiosks save a lot of waiting time at the circulation desk.",Library,Positive
+FB117,"Group discussion pods on the second floor are great for project meetings.",Library,Positive
+FB118,"High speed ethernet ports in the research corner help download large datasets quickly.",Library,Positive
+FB119,"New editions of computer science textbooks were stocked right before classes started.",Library,Positive
+FB120,"Clean seating and soft lighting make the library my favorite place on campus.",Library,Positive
+FB121,"Popular core textbooks are always out of stock because there are too few copies.",Library,Negative
+FB122,"The library closes at six PM on weekdays leaving evening students nowhere to study.",Library,Negative
+FB123,"People talk loudly in the silent reading hall and staff rarely enforce quiet rules.",Library,Negative
+FB124,"Remote access to online research databases fails with broken login errors off campus.",Library,Negative
+FB125,"Library computers are painfully slow and half the keyboards have stuck keys.",Library,Negative
+FB126,"Late fine policies are unfair when the renewal website goes down for maintenance.",Library,Negative
+FB127,"Seating capacity is totally inadequate during exam weeks and students sit on stairs.",Library,Negative
+FB128,"Several reference books have torn pages and missing chapters.",Library,Negative
+FB129,"Air conditioning in the reading room is either freezing cold or completely turned off.",Library,Negative
+FB130,"Photocopy and printing machines inside the library are frequently out of paper or jammed.",Library,Negative
+FB131,"Catalog search often shows books as available when they are nowhere on the shelves.",Library,Negative
+FB132,"Charging sockets in the first floor reading tables do not supply electricity.",Library,Negative
+FB133,"The central library opens at eight AM from Monday through Saturday.",Library,Neutral
+FB134,"Students can borrow up to four textbooks for a fourteen day loan period.",Library,Neutral
+FB135,"Library identity cards are required at the entrance scanner before entering.",Library,Neutral
+FB136,"Reference manuals and newspapers are kept on the ground floor racks.",Library,Neutral
+FB137,"The library catalog is organized using the Dewey Decimal classification system.",Library,Neutral
+FB138,"New book arrival lists are pinned on the library notice board monthly.",Library,Neutral
+FB139,"Overdue items incur a small daily fee after the due date passes.",Library,Neutral
+FB140,"Separate reading sections exist for undergraduate students and postgraduate researchers.",Library,Neutral
+FB141,"Book return drop boxes are placed outside the main entrance door.",Library,Neutral
+FB142,"Students must submit a no-dues clearance form to the library before graduation.",Library,Neutral
+FB143,"Digital thesis archives can be browsed on the intranet terminals.",Library,Neutral
+FB144,"The library seating arrangement includes single study carrels and long tables.",Library,Neutral
+FB145,"Hostel rooms are spacious, airy, and cleaned regularly by housekeeping staff.",Hostel,Positive
+FB146,"Hot water geysers in the hostel bathrooms work reliably every winter morning.",Hostel,Positive
+FB147,"The hostel warden is kind and handles student emergencies quickly and calmly.",Hostel,Positive
+FB148,"High speed hostel wifi lets us attend online workshops without buffering.",Hostel,Positive
+FB149,"The common room with table tennis and indoor games helps us unwind after classes.",Hostel,Positive
+FB150,"Biometric entry and security guards make the girls hostel feel safe at night.",Hostel,Positive
+FB151,"Laundry washing machines on each floor are convenient and save so much time.",Hostel,Positive
+FB152,"Study tables, wardrobes, and mattresses provided in the new hostel block are sturdy.",Hostel,Positive
+FB153,"Hostel corridors and staircases are swept and mopped every morning.",Hostel,Positive
+FB154,"Medical first aid support is promptly available at the hostel reception desk.",Hostel,Positive
+FB155,"Quiet hours after ten PM are respected so everyone can sleep or study peacefully.",Hostel,Positive
+FB156,"Parcel collection lockers at the hostel gate make receiving deliveries effortless.",Hostel,Positive
+FB157,"Hostel rooms have damp walls and peeling paint due to poor plumbing maintenance.",Hostel,Negative
+FB158,"Water supply in the third floor hostel washrooms stops completely every afternoon.",Hostel,Negative
+FB159,"Hostel wifi slows down to a crawl every evening and drops video lectures.",Hostel,Negative
+FB160,"Mosquitoes are unbearable because broken window mesh screens were never replaced.",Hostel,Negative
+FB161,"Common toilets are dirty and smell awful due to irregular cleaning.",Hostel,Negative
+FB162,"Curfew timings for hostel residents are overly strict compared to nearby colleges.",Hostel,Negative
+FB163,"Electrical sockets spark in room 204 and maintenance complaints take weeks to resolve.",Hostel,Negative
+FB164,"Broken cupboard locks and shaky bed frames make hostel living frustrating.",Hostel,Negative
+FB165,"Noisy construction next to the hostel disrupts sleep every early morning.",Hostel,Negative
+FB166,"Hot water heaters remain non-functional in block C throughout December.",Hostel,Negative
+FB167,"Laundry area drainage gets clogged and floods the corridor floor.",Hostel,Negative
+FB168,"Room allotment process was chaotic and several students waited days for keys.",Hostel,Negative
+FB169,"Hostel room allocation happens online prior to the start of each academic year.",Hostel,Neutral
+FB170,"Each hostel floor has sixteen shared rooms and two common study lounges.",Hostel,Neutral
+FB171,"Night attendance in the hostel is recorded at nine thirty PM daily.",Hostel,Neutral
+FB172,"Visitors are permitted only in the ground floor hostel reception area.",Hostel,Neutral
+FB173,"Hostel maintenance requests can be logged in the register at the warden office.",Hostel,Neutral
+FB174,"Students leaving campus for the weekend submit an outpass slip online.",Hostel,Neutral
+FB175,"Drinking water dispensers are located beside the staircase on every hostel wing.",Hostel,Neutral
+FB176,"The hostel committee consists of two student representatives per floor.",Hostel,Neutral
+FB177,"Annual hostel room inspection is scheduled before summer vacation begins.",Hostel,Neutral
+FB178,"Electric kettles and heavy heating appliances are listed under restricted hostel items.",Hostel,Neutral
+FB179,"Mess timings and hostel circulars are displayed on the block notice board.",Hostel,Neutral
+FB180,"Laundry pickup service visits the hostel courtyard on Wednesdays and Saturdays.",Hostel,Neutral
+FB181,"The campus canteen serves fresh, hygienic meals at very affordable student prices.",Canteen,Positive
+FB182,"South Indian breakfast items in the canteen are hot, tasty, and quickly served.",Canteen,Positive
+FB183,"Digital UPI payment counters at the food court cut down waiting queues significantly.",Canteen,Positive
+FB184,"Canteen kitchen staff wear gloves and keep dining tables spotless.",Canteen,Positive
+FB185,"Adding healthy fruit bowls and fresh juices to the canteen menu was a great move.",Canteen,Positive
+FB186,"Seating in the newly expanded cafeteria is bright, breezy, and comfortable.",Canteen,Positive
+FB187,"Canteen staff are polite and accommodate quick lunch orders between short breaks.",Canteen,Positive
+FB188,"Evening snacks like samosas and sandwiches are always crisp and freshly prepared.",Canteen,Positive
+FB189,"Separate vegetarian and non-vegetarian serving counters keep food handling clean.",Canteen,Positive
+FB190,"The coffee kiosk outside the canteen makes wonderful filter coffee during exam nights.",Canteen,Positive
+FB191,"Meal portions are generous and pricing stays reasonable for daily students.",Canteen,Positive
+FB192,"Filtered water stations inside the canteen are clean and regularly refilled.",Canteen,Positive
+FB193,"Food in the canteen is overly oily and lacks basic hygiene standards.",Canteen,Negative
+FB194,"Long queues at the billing counter waste our entire thirty-minute lunch break.",Canteen,Negative
+FB195,"Canteen prices jumped noticeably this semester while portion sizes shrank.",Canteen,Negative
+FB196,"Houseflies and dirty trays around the waste bin area make the cafeteria unpleasant.",Canteen,Negative
+FB197,"Drinking glasses and plates are often wet and poorly washed during peak hours.",Canteen,Negative
+FB198,"Half the menu items run out before one PM leaving late batches with nothing.",Canteen,Negative
+FB199,"Cold food is served in the evening mess and curries taste watered down.",Canteen,Negative
+FB200,"There are very few healthy or high-protein meal options in the cafeteria.",Canteen,Negative
+FB201,"Found hair in my lunch plate twice this week which shows poor kitchen supervision.",Canteen,Negative
+FB202,"Canteen fans barely circulate air and the dining hall feels suffocating at noon.",Canteen,Negative
+FB203,"Billing staff frequently miscalculate change and act rude when questioned.",Canteen,Negative
+FB204,"Stale bread was used in canteen sandwiches yesterday morning.",Canteen,Negative
+FB205,"The main canteen operates from seven thirty AM until eight PM daily.",Canteen,Neutral
+FB206,"A weekly canteen menu schedule is posted near the food pickup counter.",Canteen,Neutral
+FB207,"Both cash and UPI QR payments are accepted at the cafeteria registers.",Canteen,Neutral
+FB208,"The campus food court has seating capacity for two hundred students at once.",Canteen,Neutral
+FB209,"Breakfast is served between seven thirty and nine thirty in the morning.",Canteen,Neutral
+FB210,"Separate dustbins for wet food waste and dry packaging are placed near the exit.",Canteen,Neutral
+FB211,"Snacks and beverages are stocked at the smaller kiosk near the sports ground.",Canteen,Neutral
+FB212,"Canteen rates are reviewed once a year by the student mess committee.",Canteen,Neutral
+FB213,"Packed meals can be ordered at the counter using prepaid meal tokens.",Canteen,Neutral
+FB214,"The cafeteria remains open with limited menu items during semester breaks.",Canteen,Neutral
+FB215,"Hot tea and coffee vending machines are placed beside the bakery counter.",Canteen,Neutral
+FB216,"All food stalls inside campus follow standardized menu price boards.",Canteen,Neutral
+FB217,"College shuttle buses always arrive on time and follow safe driving practices.",Transportation,Positive
+FB218,"Live GPS bus tracking in the transport app makes morning commutes stress free.",Transportation,Positive
+FB219,"Bus drivers and conductors are courteous and helpful to daily commuters.",Transportation,Positive
+FB220,"Adding extra evening buses after club activities made returning home much easier.",Transportation,Positive
+FB221,"Seats on the new college coaches are clean, cushioned, and well maintained.",Transportation,Positive
+FB222,"Coverage across city pickup routes ensures students from distant suburbs can commute easily.",Transportation,Positive
+FB223,"Campus electric buggies are a huge help for moving quickly between distant blocks.",Transportation,Positive
+FB224,"Bus pass renewal online takes less than two minutes without standing in queues.",Transportation,Positive
+FB225,"Drivers strictly follow speed limits and halt cleanly at designated stops.",Transportation,Positive
+FB226,"Air conditioned buses on longer highway routes make summer travel comfortable.",Transportation,Positive
+FB227,"Special exam shuttle buses ensured everyone reached campus smoothly on test days.",Transportation,Positive
+FB228,"Covered bus bay shelters protect waiting students nicely during monsoon rains.",Transportation,Positive
+FB229,"Morning college buses are dangerously overcrowded with students forced to stand in aisles.",Transportation,Negative
+FB230,"Route 7 bus arrives twenty minutes late almost every day causing missed first lectures.",Transportation,Negative
+FB231,"Several college buses have broken air conditioning and rattling windows.",Transportation,Negative
+FB232,"The transport office does not send alerts when a route bus breaks down or changes.",Transportation,Negative
+FB233,"Bus drivers sometimes drive recklessly and skip scheduled pickup stops.",Transportation,Negative
+FB234,"Transport fees increased steeply this year despite fewer evening bus trips.",Transportation,Negative
+FB235,"Students staying back for lab work after five PM have zero shuttle options.",Transportation,Negative
+FB236,"Seat covers in the older buses are torn and dusty.",Transportation,Negative
+FB237,"The GPS bus tracker app freezes constantly and shows outdated locations.",Transportation,Negative
+FB238,"Two-wheeler parking near the main gate is overcrowded and lacks shaded cover.",Transportation,Negative
+FB239,"Bus bay area lacks proper lighting after dusk when evening classes end.",Transportation,Negative
+FB240,"Transport pass verification takes days of manual paperwork at the admin counter.",Transportation,Negative
+FB241,"College buses operate on fourteen fixed routes across the city.",Transportation,Neutral
+FB242,"Morning buses depart from starting points between six forty-five and seven fifteen AM.",Transportation,Neutral
+FB243,"Students must carry their transport ID card when boarding campus shuttles.",Transportation,Neutral
+FB244,"Evening return buses leave the main parking bay at four thirty and five forty-five PM.",Transportation,Neutral
+FB245,"Bus route numbers and stop timings are published on the transport portal.",Transportation,Neutral
+FB246,"Visitor vehicles park in the designated lot outside the security gate.",Transportation,Neutral
+FB247,"Transport fee payments are collected per semester along with tuition challans.",Transportation,Neutral
+FB248,"Campus shuttle drivers attend mandatory road safety briefings each semester.",Transportation,Neutral
+FB249,"Route changes for public holidays are announced on the student notice channel.",Transportation,Neutral
+FB250,"Buses undergo routine mechanical servicing during weekend breaks.",Transportation,Neutral
+FB251,"Temporary parking stickers for student bikes are issued at the security office.",Transportation,Neutral
+FB252,"Two accessible shuttle vans operate between the main gate and academic blocks.",Transportation,Neutral
+FB253,"The student helpdesk processed my bonafide certificate request within one day.",Administration,Positive
+FB254,"Online fee payment receipts and scholarship updates work seamlessly on the ERP portal.",Administration,Positive
+FB255,"Administrative office staff are polite and clearly explain every document requirement.",Administration,Positive
+FB256,"Digitizing transcript and degree applications saved graduates from repeated campus visits.",Administration,Positive
+FB257,"Placement cell and admin office coordinated smoothly for internship NOC letters.",Administration,Positive
+FB258,"Scholarship disbursement notices were communicated early with clear verification steps.",Administration,Positive
+FB259,"ID card replacement was quick and hassle free at the student services desk.",Administration,Positive
+FB260,"Email queries sent to the registrar office receive clear, helpful replies promptly.",Administration,Positive
+FB261,"Admission counseling and document verification counters were remarkably well organized.",Administration,Positive
+FB262,"The grievance redressal portal tracks complaint status transparently until resolution.",Administration,Positive
+FB263,"Fee installment requests for students facing financial hardship were approved compassionately.",Administration,Positive
+FB264,"Circulars and official announcements are neatly summarized on the campus dashboard.",Administration,Positive
+FB265,"Getting a simple bonafide certificate takes five days and endless counter signatures.",Administration,Negative
+FB266,"Administrative staff speak rudely and send students running between different offices.",Administration,Negative
+FB267,"The fee payment portal deducted money twice and refund support took over a month.",Administration,Negative
+FB268,"Important scholarship deadlines are posted at the last minute with zero reminders.",Administration,Negative
+FB269,"Office counters stay closed during posted working hours with nobody at the desk.",Administration,Negative
+FB270,"Transcript and migration certificate processing is painfully slow and outdated.",Administration,Negative
+FB271,"Admin phone lines never connect and grievance emails go completely ignored.",Administration,Negative
+FB272,"There is total confusion over document formats required for education loan letters.",Administration,Negative
+FB273,"Student ID card printing has been delayed for two months since orientation.",Administration,Negative
+FB274,"Late fee penalties are charged automatically even when the ERP server crashes.",Administration,Negative
+FB275,"Name spelling corrections in official records require multiple tedious paper forms.",Administration,Negative
+FB276,"Accounts department refuses to provide clear itemized breakdowns for miscellaneous fees.",Administration,Negative
+FB277,"The administrative office remains open from nine AM to five PM on weekdays.",Administration,Neutral
+FB278,"Bonafide and fee structure letters can be requested through the student ERP portal.",Administration,Neutral
+FB279,"Original admission documents are verified at the registrar desk during orientation week.",Administration,Neutral
+FB280,"Scholarship application forms are accepted at counter three in the admin block.",Administration,Neutral
+FB281,"Official college circulars are archived chronologically on the university website.",Administration,Neutral
+FB282,"Tuition fee due dates are announced at the beginning of every semester.",Administration,Neutral
+FB283,"No-dues clearance requires signatures from the library, lab, and accounts offices.",Administration,Neutral
+FB284,"Grievance committee meetings are held on the first Wednesday of every month.",Administration,Neutral
+FB285,"Student contact details and parent phone numbers can be updated via the ERP profile.",Administration,Neutral
+FB286,"The accounts window handles fee receipts, challans, and caution deposit refunds.",Administration,Neutral
+FB287,"Identity card renewal stickers are distributed by the student affairs office each August.",Administration,Neutral
+FB288,"Transcript processing guidelines and fee tables are listed on the examination cell page.",Administration,Neutral
+FB289,"Practical coding assignments in the new curriculum really sharpen our problem solving abilities.",Academics,Positive
+FB290,"The structured lab manual helps students complete weekly experiments smoothly.",Academics,Positive
+FB291,"Academic seminars and research workshops add strong practical value to our degree.",Academics,Positive
+FB292,"Semester course plans were shared on day one with clear grading criteria.",Academics,Positive
+FB293,"Mock placement tests organized under the academic cell boosted our confidence.",Academics,Positive
+FB294,"Updated Python and machine learning electives prepare us well for internships.",Academics,Positive
+FB295,"Exam scheduling left sensible study gaps between difficult core papers.",Academics,Positive
+FB296,"Hands-on capstone reviews gave helpful milestones throughout final year.",Academics,Positive
+FB297,"The outdated syllabus ignores cloud tools and wastes time on obsolete theory.",Academics,Negative
+FB298,"Sudden changes to the exam timetable created unnecessary panic before finals.",Academics,Negative
+FB299,"Too many theory subjects have zero practical coding or lab application.",Academics,Negative
+FB300,"Internal assessment marks were uploaded late with multiple calculation errors.",Academics,Negative
+FB301,"Backlog exam registration portal showed errors right before the submission deadline.",Academics,Negative
+FB302,"Strict attendance penalties hurt students participating in technical competitions.",Academics,Negative
+FB303,"Lab exam instructions were confusing and supervisors gave conflicting rules.",Academics,Negative
+FB304,"Core courses lack sufficient tutorial hours for solving numerical problems.",Academics,Negative
+FB305,"Semester four includes five theory courses and three practical laboratory subjects.",Academics,Neutral
+FB306,"The academic calendar specifies exam dates, holidays, and project review windows.",Academics,Neutral
+FB307,"Students select two open electives from the course catalog before registration closes.",Academics,Neutral
+FB308,"End-semester exam hall tickets become downloadable one week prior to tests.",Academics,Neutral
+FB309,"Minimum attendance requirement for appearing in university exams is seventy five percent.",Academics,Neutral
+FB310,"Course outcome mappings are listed in the official syllabus handbook.",Academics,Neutral
+FB311,"Practical viva schedules are posted on the department notice board.",Academics,Neutral
+FB312,"Credit requirements for honors degrees include two additional advanced courses.",Academics,Neutral
+FB313,"Our professor breaks down tough concepts clearly and welcomes every question.",Faculty,Positive
+FB314,"Faculty advisors genuinely care about student progress and career guidance.",Faculty,Positive
+FB315,"The algorithms lecturer uses clear diagrams that make lectures easy to follow.",Faculty,Positive
+FB316,"Instructors return graded quizzes promptly with detailed written feedback.",Faculty,Positive
+FB317,"Teachers stay approachable after lectures and help debug project code patiently.",Faculty,Positive
+FB318,"Our faculty mentor reviewed our research paper draft multiple times.",Faculty,Positive
+FB319,"Visiting industry lecturers brought great real-world examples into class.",Faculty,Positive
+FB320,"Professors encourage open discussion and keep morning classes lively.",Faculty,Positive
+FB321,"Some lecturers rush through complex slides and ignore student questions.",Faculty,Negative
+FB322,"Faculty members frequently cancel morning classes without notifying students earlier.",Faculty,Negative
+FB323,"Several instructors refuse doubt sessions and tell students to memorize notes.",Faculty,Negative
+FB324,"Teachers arrive late to lab sessions and offer very little guidance.",Faculty,Negative
+FB325,"Course instructors take weeks to reply to urgent academic emails.",Faculty,Negative
+FB326,"A few professors grade harshly without explaining where marks were deducted.",Faculty,Negative
+FB327,"The substitute lecturer struggles to explain basic programming concepts clearly.",Faculty,Negative
+FB328,"Faculty mentors were mostly unreachable during final project review week.",Faculty,Negative
+FB329,"Faculty office hours are held every Wednesday afternoon in the staff block.",Faculty,Neutral
+FB330,"Each student batch is assigned a faculty mentor for semester check-ins.",Faculty,Neutral
+FB331,"The computer science faculty team includes professors and teaching fellows.",Faculty,Neutral
+FB332,"Instructors upload weekly lecture presentations to the learning management system.",Faculty,Neutral
+FB333,"Faculty coordinators manage timetable adjustments and lab slot allocations.",Faculty,Neutral
+FB334,"Department teachers attend annual pedagogy workshops before term starts.",Faculty,Neutral
+FB335,"Lab instructors verify student attendance logs at the start of practical sessions.",Faculty,Neutral
+FB336,"Course teachers announce assignment submission guidelines during introductory lectures.",Faculty,Neutral
+FB337,"Smart classrooms have bright projectors, clean whiteboards, and strong wifi coverage.",Infrastructure,Positive
+FB338,"Computer laboratories run smoothly with fast systems and reliable power backup.",Infrastructure,Positive
+FB339,"Campus restrooms and corridors are spotless and cleaned throughout the day.",Infrastructure,Positive
+FB340,"Air conditioned lecture halls make afternoon classes very comfortable.",Infrastructure,Positive
+FB341,"High speed campus wifi handles video lectures and cloud downloads effortlessly.",Infrastructure,Positive
+FB342,"Drinking water coolers in every academic block are clean and cold.",Infrastructure,Positive
+FB343,"Well lit campus pathways and tidy lawns create a safe pleasant environment.",Infrastructure,Positive
+FB344,"Elevators and wide ramps make the engineering building accessible for everyone.",Infrastructure,Positive
+FB345,"Broken projectors and dim classroom lighting make slides impossible to read.",Infrastructure,Negative
+FB346,"Campus wifi drops constantly in lecture rooms and computer labs.",Infrastructure,Negative
+FB347,"Broken air conditioners and faulty fans make classrooms unbearably hot.",Infrastructure,Negative
+FB348,"Restrooms in the science block have leaking taps and terrible sanitation.",Infrastructure,Negative
+FB349,"Old lab computers freeze frequently and take ten minutes just to boot.",Infrastructure,Negative
+FB350,"Leaky roofs drip rainwater directly onto hallway floors during storms.",Infrastructure,Negative
+FB351,"Damaged classroom benches and loose power sockets need urgent repair.",Infrastructure,Negative
+FB352,"Frequent power outages interrupt lab exams because backup generators fail.",Infrastructure,Negative
+FB353,"The academic complex houses thirty classrooms, six computer labs, and one auditorium.",Infrastructure,Neutral
+FB354,"Campus IT team performs routine wifi router upgrades during weekend nights.",Infrastructure,Neutral
+FB355,"Water coolers and fire safety kits are installed on each building floor.",Infrastructure,Neutral
+FB356,"Classroom projector maintenance is handled by the technical support desk.",Infrastructure,Neutral
+FB357,"Solar panels on the rooftop supply part of the campus daytime electricity.",Infrastructure,Neutral
+FB358,"Building security guards monitor entry gates and parking lots round the clock.",Infrastructure,Neutral
+FB359,"Seminar room reservations require prior approval from the facility coordinator.",Infrastructure,Neutral
+FB360,"Generator fuel checks are conducted weekly by the campus electrical team.",Infrastructure,Neutral
+FB361,"The library reading hall is quiet, spacious, and stocked with updated textbooks.",Library,Positive
+FB362,"Helpful library staff assist quickly with finding journals and reference books.",Library,Positive
+FB363,"Online library book renewal and digital e-resource access work effortlessly.",Library,Positive
+FB364,"Extended library hours during exam season are a huge blessing for students.",Library,Positive
+FB365,"Plenty of power sockets and quiet study desks make the library very productive.",Library,Positive
+FB366,"New GATE, coding, and data science books were added to the library shelf.",Library,Positive
+FB367,"Air conditioned reading rooms keep the library comfortable all afternoon.",Library,Positive
+FB368,"Self-service book checkout kiosks eliminate long lines at the library desk.",Library,Positive
+FB369,"Library runs out of core engineering textbooks every semester before exams.",Library,Negative
+FB370,"The library closes too early on weekdays and stays shut on Sundays.",Library,Negative
+FB371,"Loud talking in the reading hall ruins concentration and staff ignore it.",Library,Negative
+FB372,"Remote login for library e-journals breaks constantly off campus.",Library,Negative
+FB373,"Slow library computers and jammed printers delay urgent project printing.",Library,Negative
+FB374,"Insufficient seating in the library forces students to study on the floor.",Library,Negative
+FB375,"Several library reference books are torn, outdated, and missing key pages.",Library,Negative
+FB376,"Poor cooling and broken charging sockets make library study tables unusable.",Library,Negative
+FB377,"Library opening hours are eight AM to eight PM Monday through Saturday.",Library,Neutral
+FB378,"Students use their library smart card to issue up to four books.",Library,Neutral
+FB379,"Periodicals, magazines, and daily newspapers are placed near the library entrance.",Library,Neutral
+FB380,"Book return reminders are sent automatically to student email accounts.",Library,Neutral
+FB381,"Reference textbooks marked for in-library reading cannot be checked out overnight.",Library,Neutral
+FB382,"The digital library section provides terminal access to research archives.",Library,Neutral
+FB383,"Lost library books must be replaced or compensated per library policy.",Library,Neutral
+FB384,"Thesis copies submitted by past graduates are cataloged on the upper floor.",Library,Neutral
+FB385,"Hostel rooms are clean, well ventilated, and maintained properly every week.",Hostel,Positive
+FB386,"Reliable hot water and steady hostel wifi make living on campus comfortable.",Hostel,Positive
+FB387,"Our hostel warden responds fast to maintenance requests and student concerns.",Hostel,Positive
+FB388,"Clean hostel washrooms and daily corridor sweeping keep the block hygienic.",Hostel,Positive
+FB389,"Hostel laundry machines and common recreation rooms are super convenient.",Hostel,Positive
+FB390,"Strong security guards and biometric gates keep the hostel premises safe.",Hostel,Positive
+FB391,"New hostel study desks and comfortable beds improved room quality nicely.",Hostel,Positive
+FB392,"Peaceful quiet hours in the hostel let residents sleep and revise well.",Hostel,Positive
+FB393,"Hostel washrooms have water shortages every morning and dirty clogged drains.",Hostel,Negative
+FB394,"Hostel wifi disconnects repeatedly at night during online coding contests.",Hostel,Negative
+FB395,"Broken window mesh lets mosquitoes swarm into hostel rooms every evening.",Hostel,Negative
+FB396,"Hostel maintenance complaints about leaking pipes and broken locks go ignored.",Hostel,Negative
+FB397,"Hot water geysers in the hostel block have been broken all winter.",Hostel,Negative
+FB398,"Overly strict hostel curfew rules unfairly restrict evening library study.",Hostel,Negative
+FB399,"Peeling wall paint, damp ceilings, and shaky beds make hostel rooms miserable.",Hostel,Negative
+FB400,"Delayed hostel room allotment left first-year students waiting with luggage.",Hostel,Negative
+FB401,"Hostel room allocation lists are published before the new semester begins.",Hostel,Neutral
+FB402,"Hostel residents mark evening attendance at nine thirty PM daily.",Hostel,Neutral
+FB403,"Maintenance issues in hostel rooms are recorded in the warden logbook.",Hostel,Neutral
+FB404,"Weekend leave from the hostel requires an approved digital outpass.",Hostel,Neutral
+FB405,"Each hostel wing includes shared study rooms and drinking water stations.",Hostel,Neutral
+FB406,"Guest visitors sign the hostel security register at the main desk.",Hostel,Neutral
+FB407,"Hostel rooms contain a bed, study table, chair, and steel wardrobe.",Hostel,Neutral
+FB408,"Hostel room cleaning schedules are displayed outside each floor corridor.",Hostel,Neutral
+FB409,"Canteen meals are fresh, tasty, hygienic, and reasonably priced for students.",Canteen,Positive
+FB410,"Quick UPI billing and polite canteen staff keep lunch queues moving fast.",Canteen,Positive
+FB411,"The cafeteria serves hot breakfast, crisp snacks, and healthy fruit juices.",Canteen,Positive
+FB412,"Spotless dining tables and gloved kitchen staff show great canteen hygiene.",Canteen,Positive
+FB413,"Generous lunch portions and affordable prices make the canteen awesome.",Canteen,Positive
+FB414,"Clean seating and good ventilation make the campus cafeteria enjoyable.",Canteen,Positive
+FB415,"Fresh filter coffee and warm sandwiches at the canteen are student favorites.",Canteen,Positive
+FB416,"Filtered drinking water and neat counters keep the food court welcoming.",Canteen,Positive
+FB417,"Canteen food is too oily, stale, and lacks basic kitchen hygiene.",Canteen,Negative
+FB418,"Slow billing queues at the canteen waste our entire short lunch break.",Canteen,Negative
+FB419,"Canteen prices increased sharply while food quality and portions dropped.",Canteen,Negative
+FB420,"Flies around food trays and poorly washed plates make the canteen unhygienic.",Canteen,Negative
+FB421,"Popular canteen lunch items finish early leaving afternoon students hungry.",Canteen,Negative
+FB422,"Cold watered-down curries and rude counter staff ruin the cafeteria experience.",Canteen,Negative
+FB423,"Hardly any healthy meal options exist on the greasy canteen menu.",Canteen,Negative
+FB424,"Poor air circulation makes the crowded canteen unbearably stuffy at lunch.",Canteen,Negative
+FB425,"The campus canteen stays open from seven thirty AM to eight PM.",Canteen,Neutral
+FB426,"Daily canteen menu items and prices are listed on the display board.",Canteen,Neutral
+FB427,"Students pay at the cafeteria using cash or digital UPI scanners.",Canteen,Neutral
+FB428,"Breakfast, lunch, and evening snacks are served at separate canteen counters.",Canteen,Neutral
+FB429,"Dry waste and food waste bins are positioned beside the cafeteria exit.",Canteen,Neutral
+FB430,"The student mess committee reviews canteen menu rates every academic year.",Canteen,Neutral
+FB431,"Tea and coffee vending machines operate near the main canteen entrance.",Canteen,Neutral
+FB432,"Canteen seating accommodates two hundred students across indoor tables.",Canteen,Neutral
+FB433,"College buses arrive punctually and drivers follow safe traffic rules.",Transportation,Positive
+FB434,"Live GPS tracking on the bus app makes morning commutes super smooth.",Transportation,Positive
+FB435,"Clean cushioned seats and cool AC buses make long rides comfortable.",Transportation,Positive
+FB436,"Helpful bus drivers and broad city routes simplify daily campus travel.",Transportation,Positive
+FB437,"Extra evening shuttle buses after labs are really convenient for commuters.",Transportation,Positive
+FB438,"Online bus pass renewal works fast without waiting in long queues.",Transportation,Positive
+FB439,"Campus electric shuttles save time walking between distant academic blocks.",Transportation,Positive
+FB440,"Shaded bus bay shelters protect commuting students well during heavy rain.",Transportation,Positive
+FB441,"Overcrowded college buses force students to stand dangerously in the aisle.",Transportation,Negative
+FB442,"Morning shuttle buses arrive thirty minutes late causing missed first classes.",Transportation,Negative
+FB443,"Broken AC, torn seats, and noisy windows make bus rides uncomfortable.",Transportation,Negative
+FB444,"Transport office fails to send alerts when buses break down or reroute.",Transportation,Negative
+FB445,"Reckless driving and skipped bus stops put student commuters at risk.",Transportation,Negative
+FB446,"Steep bus fee hikes with fewer evening shuttles frustrate daily commuters.",Transportation,Negative
+FB447,"Broken GPS bus tracker app freezes and shows wrong shuttle locations.",Transportation,Negative
+FB448,"Crowded two-wheeler parking and dark bus bays feel unsafe after dusk.",Transportation,Negative
+FB449,"College transport operates fourteen bus routes across the metro area.",Transportation,Neutral
+FB450,"Bus timings and pickup stop lists are posted on the transport portal.",Transportation,Neutral
+FB451,"Students scan their transport ID pass while boarding campus buses.",Transportation,Neutral
+FB452,"Return shuttle buses depart the campus parking bay at four thirty PM.",Transportation,Neutral
+FB453,"Vehicle parking permits are issued by the campus security office.",Transportation,Neutral
+FB454,"Buses undergo scheduled mechanical checks during non-working weekends.",Transportation,Neutral
+FB455,"Holiday bus route adjustments are posted on the official student notice board.",Transportation,Neutral
+FB456,"Two campus shuttle vans run loops between the main gate and hostels.",Transportation,Neutral
+FB457,"Admin office staff processed my bonafide certificate quickly and politely.",Administration,Positive
+FB458,"Online ERP fee payment and instant digital receipts work smoothly.",Administration,Positive
+FB459,"Clear scholarship circulars and fast document verification helped students greatly.",Administration,Positive
+FB460,"Digital transcript requests saved graduates from standing in office queues.",Administration,Positive
+FB461,"Helpful student desk staff explained every form requirement patiently.",Administration,Positive
+FB462,"Prompt email replies from the registrar office resolved my issue quickly.",Administration,Positive
+FB463,"Transparent grievance portal tracking keeps students updated on complaint status.",Administration,Positive
+FB464,"Placement cell and admin office coordinated internship NOC letters smoothly.",Administration,Positive
+FB465,"Getting a simple certificate from the admin office takes days of signatures.",Administration,Negative
+FB466,"Rude administrative staff send students back and forth between counters.",Administration,Negative
+FB467,"Fee portal errors deducted payment twice and refunds take weeks to arrive.",Administration,Negative
+FB468,"Scholarship notices appear at the last minute with zero advance reminders.",Administration,Negative
+FB469,"Admin counters stay empty during office hours and emails go unanswered.",Administration,Negative
+FB470,"Slow transcript processing and tedious paper forms delay job applications.",Administration,Negative
+FB471,"Confusing document rules for education loans waste hours at the accounts desk.",Administration,Negative
+FB472,"Delayed ID card printing and unfair ERP late fees frustrate students.",Administration,Negative
+FB473,"The administrative block operates weekdays from nine AM until five PM.",Administration,Neutral
+FB474,"Bonafide certificate requests are submitted online through the student ERP.",Administration,Neutral
+FB475,"Scholarship forms are collected at counter three in the admin office.",Administration,Neutral
+FB476,"Official university circulars are archived by date on the college website.",Administration,Neutral
+FB477,"Graduation no-dues clearance needs verification from library, lab, and accounts.",Administration,Neutral
+FB478,"Semester tuition deadlines are announced in the academic fee circular.",Administration,Neutral
+FB479,"Student address and contact updates are processed through the ERP profile.",Administration,Neutral
+FB480,"Grievance committee reviews submitted records on the first Wednesday monthly.",Administration,Neutral

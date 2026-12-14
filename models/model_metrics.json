@@ -1,0 +1,258 @@
+{
+  "trained_at_utc": "2026-12-14T17:13:54.674709+00:00",
+  "random_state": 42,
+  "test_size": 0.25,
+  "dataset": {
+    "total_rows": 480,
+    "train_rows": 360,
+    "test_rows": 120,
+    "sentiment_distribution": {
+      "Positive": 160,
+      "Negative": 160,
+      "Neutral": 160
+    },
+    "category_distribution": {
+      "Academics": 60,
+      "Faculty": 60,
+      "Infrastructure": 60,
+      "Library": 60,
+      "Hostel": 60,
+      "Canteen": 60,
+      "Transportation": 60,
+      "Administration": 60
+    },
+    "limitations": [
+      "Curated educational dataset (480 samples) designed for a college mini-project.",
+      "Short, single-topic English sentences; sarcasm, regional slang, or multi-topic complaints can reduce confidence.",
+      "Should be periodically retrained on real anonymized campus submissions for production use."
+    ]
+  },
+  "sentiment_model": {
+    "accuracy": 0.7417,
+    "precision_weighted": 0.7423,
+    "recall_weighted": 0.7417,
+    "f1_weighted": 0.7415,
+    "f1_macro": 0.7415,
+    "cv_5fold_f1_mean": 0.7601,
+    "cv_5fold_f1_std": 0.0232,
+    "labels": [
+      "Positive",
+      "Negative",
+      "Neutral"
+    ],
+    "confusion_matrix": [
+      [
+        28,
+        5,
+        7
+      ],
+      [
+        5,
+        30,
+        5
+      ],
+      [
+        5,
+        4,
+        31
+      ]
+    ],
+    "classification_report": {
+      "Positive": {
+        "precision": 0.7368421052631579,
+        "recall": 0.7,
+        "f1-score": 0.717948717948718,
+        "support": 40.0
+      },
+      "Negative": {
+        "precision": 0.7692307692307693,
+        "recall": 0.75,
+        "f1-score": 0.759493670886076,
+        "support": 40.0
+      },
+      "Neutral": {
+        "precision": 0.7209302325581395,
+        "recall": 0.775,
+        "f1-score": 0.7469879518072289,
+        "support": 40.0
+      },
+      "accuracy": 0.7416666666666667,
+      "macro avg": {
+        "precision": 0.7423343690173555,
+        "recall": 0.7416666666666667,
+        "f1-score": 0.7414767802140076,
+        "support": 120.0
+      },
+      "weighted avg": {
+        "precision": 0.7423343690173555,
+        "recall": 0.7416666666666667,
+        "f1-score": 0.7414767802140076,
+        "support": 120.0
+      }
+    }
+  },
+  "category_model": {
+    "accuracy": 0.8667,
+    "precision_weighted": 0.8701,
+    "recall_weighted": 0.8667,
+    "f1_weighted": 0.8667,
+    "f1_macro": 0.8667,
+    "cv_5fold_f1_mean": 0.8515,
+    "cv_5fold_f1_std": 0.0272,
+    "labels": [
+      "Academics",
+      "Faculty",
+      "Infrastructure",
+      "Library",
+      "Hostel",
+      "Canteen",
+      "Transportation",
+      "Administration"
+    ],
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        11,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        12,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        14,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        14,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14
+      ]
+    ],
+    "classification_report": {
+      "Academics": {
+        "precision": 0.8571428571428571,
+        "recall": 0.8,
+        "f1-score": 0.8275862068965517,
+        "support": 15.0
+      },
+      "Faculty": {
+        "precision": 0.9375,
+        "recall": 1.0,
+        "f1-score": 0.967741935483871,
+        "support": 15.0
+      },
+      "Infrastructure": {
+        "precision": 0.6875,
+        "recall": 0.7333333333333333,
+        "f1-score": 0.7096774193548387,
+        "support": 15.0
+      },
+      "Library": {
+        "precision": 0.8571428571428571,
+        "recall": 0.8,
+        "f1-score": 0.8275862068965517,
+        "support": 15.0
+      },
+      "Hostel": {
+        "precision": 0.9230769230769231,
+        "recall": 0.8,
+        "f1-score": 0.8571428571428571,
+        "support": 15.0
+      },
+      "Canteen": {
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9655172413793104,
+        "support": 15.0
+      },
+      "Transportation": {
+        "precision": 0.875,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9032258064516129,
+        "support": 15.0
+      },
+      "Administration": {
+        "precision": 0.8235294117647058,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.875,
+        "support": 15.0
+      },
+      "accuracy": 0.8666666666666667,
+      "macro avg": {
+        "precision": 0.8701115061409179,
+        "recall": 0.8666666666666667,
+        "f1-score": 0.8666847092006992,
+        "support": 120.0
+      },
+      "weighted avg": {
+        "precision": 0.8701115061409178,
+        "recall": 0.8666666666666667,
+        "f1-score": 0.8666847092006992,
+        "support": 120.0
+      }
+    }
+  }
+}
